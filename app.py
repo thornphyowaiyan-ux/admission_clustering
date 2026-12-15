@@ -7,7 +7,7 @@ import joblib
 import os
 from sklearn.decomposition import PCA
 
-org_df = pd.read_csv('../final project/admissions.csv')
+org_df = pd.read_csv('admissions.csv')
 feature_list = [
     'los_days',
     'num_procedures',
